@@ -17,6 +17,10 @@
 
 ---
 
+## Aperçu
+
+![Widget BambuJab (données fictives)](docs/images/bambujab_widget.png)
+
 ## ✨ Fonctionnalités
 
 - 🖨️ **Surveillance temps réel** (MQTT) : état d'impression, étape, progression, couche, temps restant, températures (buse / plateau / chambre), ventilateurs, vitesse, Wi-Fi, lumière, usure et type de buse.
